@@ -5,6 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./popup.css" />
+    <link rel="stylesheet" href="./linkedin.css" />
 </head>
 <body>
 
@@ -15,6 +16,11 @@
 <p class="subtitle">
     Declutter your browser intelligently.
 </p>
+
+<div class="view-switcher" role="tablist" aria-label="eXtab views">
+    <button id="viewTabManagerBtn" class="view-btn active" type="button" role="tab">Tab Manager</button>
+    <button id="viewLinkedInBtn" class="view-btn" type="button" role="tab">LinkedIn Data</button>
+</div>
 
 <div id="settingsPanel" class="section settings-panel" hidden>
     <p class="settings-label">Google AI Studio API Key</p>
@@ -29,6 +35,7 @@
     <p id="apiKeyStatus" class="settings-status"></p>
 </div>
 
+<div id="tabManagerView" class="view">
 <div class="section">
     <button id="readTabsBtn" type="button">Read Tabs</button>
     <p id="tabCount"></p>
@@ -54,6 +61,24 @@
     </div>
     <div id="staleCardContainer"></div>
 </div>
+</div>
+
+<div id="linkedinView" class="view" hidden>
+
+    <div class="section">
+        <p class="linkedin-hint">
+            Reads every LinkedIn profile (linkedin.com/in/...) open in <strong>this window</strong> and exports the details as a CSV. Runs only when you click Scan. Nothing leaves your browser.
+        </p>
+
+        <button id="scanLinkedInBtn" type="button">Scan LinkedIn Tabs</button>
+        <p id="linkedinStatus" class="linkedin-status"></p>
+        <ul id="linkedinList" class="linkedin-list"></ul>
+
+        <button id="downloadLinkedInCsvBtn" type="button" disabled>Download CSV</button>
+    </div>
+
+</div>
+
 
 <script src="./popup.js" type="module"></script>
 </body>
