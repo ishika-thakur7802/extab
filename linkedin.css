@@ -1,0 +1,83 @@
+/* linkedin.css — styles for the view switcher and LinkedIn Data view.
+   Kept separate so popup.css is untouched. Tweak colors to match your theme. */
+
+.view[hidden] {
+  display: none !important;
+}
+
+.view-switcher {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0 12px;
+  padding: 3px;
+  border-radius: 8px;
+  background: rgba(127, 127, 127, 0.15);
+}
+
+.view-switcher .view-btn {
+  flex: 1;
+  width: auto;
+  margin: 0;
+  padding: 6px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.view-switcher .view-btn.active {
+  background: rgba(127, 127, 127, 0.35);
+  font-weight: 600;
+}
+
+.linkedin-hint {
+  margin: 0 0 10px;
+  font-size: 12px;
+  opacity: 0.8;
+  line-height: 1.4;
+}
+
+.linkedin-status {
+  margin: 8px 0;
+  font-size: 12px;
+}
+
+.linkedin-list {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.linkedin-list li {
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  font-size: 12px;
+  background: rgba(127, 127, 127, 0.12);
+  border-left: 3px solid transparent;
+}
+
+.linkedin-list li.li-ok {
+  border-left-color: #2e9e5b;
+}
+
+.linkedin-list li.li-fail {
+  border-left-color: #d9534f;
+}
+
+.linkedin-list .li-note {
+  margin-top: 2px;
+  opacity: 0.75;
+  font-size: 11px;
+}
+
+#downloadLinkedInCsvBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
