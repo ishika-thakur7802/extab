@@ -1,7 +1,7 @@
 # eXtab – Smart Chrome Tab Manager
 
 > A Chrome extension that helps reduce tab clutter by identifying duplicate tabs and surfacing long-idle tabs for cleanup.
-
+**USE HERE** - https://chromewebstore.google.com/detail/extab/edmghndffgblfniechgkpcpadbljoimn
 ![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-blue)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
 ![Manifest](https://img.shields.io/badge/Manifest-V3-green)
